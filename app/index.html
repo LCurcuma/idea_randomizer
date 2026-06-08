@@ -1,24 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Idea Randomizer</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <header>
-        <nav></nav>
+      <nav>
+        <select name="categories" id="categories">
+          <option value="character">Character</option>
+          <option value="pose">Pose</option>
+          <option value="clothes">Clothes</option>
+          <option value="places">Places</option>
+          <option value="tutorials">Tutorials</option>
+        </select>
+        <div class="links">
+          <a href="add_idea.html">+</a>
+          <a href="all_ideas.html">!</a>
+        </div>
+      </nav>
     </header>
     <main>
-    <h1>IDEA RANDOMIZER</h1>
-    <div class="idea_container">
-        <img id="ideaImage" src="" style="width: 95vw; height: 250px; border: 1px solid black; background: gray;" alt="Yao Yao and Qi Qi" class="idea_img_big"/>
+      <h1>IDEA RANDOMIZER</h1>
+      <div class="idea_container">
+        <img
+          id="ideaImage"
+          src=""
+          style="
+            width: 95vw;
+            height: 250px;
+            border: 1px solid black;
+            background: gray;
+          "
+          alt=""
+          class="idea_img_big"
+        />
         <p id="ideaText"></p>
-    </div>
-    <button class="ideate_btn" onclick="setIdea()">Ideate!</button>
+      </div>
+      <button class="ideate_btn" onclick="setIdea()">Ideate!</button>
     </main>
     <footer></footer>
     <script src="func/index.js"></script>
-</body>
+  </body>
 </html>
