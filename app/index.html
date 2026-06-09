@@ -9,7 +9,7 @@
   <body>
     <header>
       <nav>
-        <select name="categories" id="categories">
+        <select id="categories" name="categories" id="categories">
           <option value="character">Character</option>
           <option value="pose">Pose</option>
           <option value="clothes">Clothes</option>
@@ -40,7 +40,7 @@
         />
         <p id="ideaText"></p>
       </div>
-      <button class="ideate_btn" onclick="setIdea()">Ideate!</button>
+      <button class="ideate_btn" onclick="setIdea(document.getElementById('categories').value)">Ideate!</button>
     </main>
     <footer>
       <a href="https://github.com/LCurcuma/idea_randomizer"

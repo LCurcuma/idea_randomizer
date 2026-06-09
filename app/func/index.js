@@ -1,4 +1,4 @@
-function setIdea() {
+function setIdea(category) {
     fetch("data/names.json")
       .then((response) => response.json())
         .then((data) => {
