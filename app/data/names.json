@@ -1,14 +1,72 @@
-[
-    {
+{
+    "characters": [
+      {
         "img": "img/photo_2026-06-07_21-51-00.jpg",
         "name": "Yao Yao and Qi Qi"
-    },
-    {
+      },
+      {
         "img": "img/photo_2026-06-07_22-05-07.jpg",
         "name": "Sayu, Prune, Klee, Yao Yao and Qi Qi with friends"
-    },
-    {
-      "img": "img/photo_2026-06-07_22-06-33.jpg",
-      "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
-    }
-]
+      },
+      {
+        "img": "img/photo_2026-06-07_22-06-33.jpg",
+        "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
+      }
+    ],
+    "poses": [
+      {
+        "img": "img/photo_2026-06-07_21-51-00.jpg",
+        "name": "Yao Yao and Qi Qi"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-05-07.jpg",
+        "name": "Sayu, Prune, Klee, Yao Yao and Qi Qi with friends"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-06-33.jpg",
+        "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
+      }
+    ],
+    "clothes": [
+      {
+        "img": "img/photo_2026-06-07_21-51-00.jpg",
+        "name": "Yao Yao and Qi Qi"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-05-07.jpg",
+        "name": "Sayu, Prune, Klee, Yao Yao and Qi Qi with friends"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-06-33.jpg",
+        "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
+      }
+    ],
+    "places": [
+      {
+        "img": "img/photo_2026-06-07_21-51-00.jpg",
+        "name": "Yao Yao and Qi Qi"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-05-07.jpg",
+        "name": "Sayu, Prune, Klee, Yao Yao and Qi Qi with friends"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-06-33.jpg",
+        "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
+      }
+    ],
+    "tutorials": [
+      {
+        "img": "img/photo_2026-06-07_21-51-00.jpg",
+        "name": "Yao Yao and Qi Qi"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-05-07.jpg",
+        "name": "Sayu, Prune, Klee, Yao Yao and Qi Qi with friends"
+      },
+      {
+        "img": "img/photo_2026-06-07_22-06-33.jpg",
+        "name": "Sayu, Klee, Qi Qi, Prune and Yao Yao"
+      }
+    ]
+}
